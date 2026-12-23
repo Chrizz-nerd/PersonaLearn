@@ -6,6 +6,8 @@
 
 Watch the board fill in as your teacher speaks. Ask about a step you missed, then pick up where you left off.
 
+[**QuickSort classroom demo (4:26)**](https://github.com/Chrizz-nerd/PersonaLearn/releases/tag/quicksort-demo)　·　[**Download MP4 (249 MiB)**](https://github.com/Chrizz-nerd/PersonaLearn/releases/download/quicksort-demo/PersonaLearn-QuickSort-Demo.mp4)
+
 [**Try a lesson**](#try-a-lesson)　·　[**Meet the teachers**](#meet-the-teachers)　·　[**Run locally**](#run-locally)　·　[**Explore the code**](#explore-the-code)
 
 </div>
