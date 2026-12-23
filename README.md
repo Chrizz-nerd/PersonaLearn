@@ -6,10 +6,6 @@
 
 Watch the board fill in as your teacher speaks. Ask about a step you missed, then pick up where you left off.
 
-![Sophia explains Rust borrowing with notes and highlighted code on the classroom board](docs/classroom-demo.jpg)
-
-*Sophia explains Rust borrowing in an earlier version of the classroom.*
-
 [**Try a lesson**](#try-a-lesson)　·　[**Meet the teachers**](#meet-the-teachers)　·　[**Run locally**](#run-locally)　·　[**Explore the code**](#explore-the-code)
 
 </div>
